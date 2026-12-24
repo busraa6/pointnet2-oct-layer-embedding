@@ -1,7 +1,7 @@
 # Layer-Embedded 3D PointNet++ for Retinal Disease Classification from OCT Point Clouds
 
 Repository of the paper presented at **UBMK 2026** (11th International Conference on Computer Science and
-Engineering), which received the **Best Paper Award**.
+Engineering), where it was selected as **one of the best papers**.
 
 Büşra Şahin, Yasemin Turkan, F. Boray Tek ·
 [Paper on IEEE Xplore](https://doi.org/10.1109/UBMK71847.2026.11745271)
