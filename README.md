@@ -174,7 +174,7 @@ number 122E509.
 - A. Thiéry et al., "Medical application of geometric deep learning for the diagnosis of glaucoma", Translational
   Vision Science & Technology, 2023 (one-hot layer code).
 - M. S. Nazlı, Y. Turkan, F. B. Tek, "Self-supervised learning of 3D structure from 2D OCT slices for retinal disease
-  diagnosis", UBMK, 2025 (2D model).
+  diagnosis on UK Biobank scans", UBMK, 2025 (2D model, tested on OCTA-500).
 
 ## License
 
